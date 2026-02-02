@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 1 – Imperative (jQuery)</title>
+
+  <style>
+    .highlight {
+      background: yellow;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="btn">Toggle Highlight</button>
+  <p id="text">This is a paragraph</p>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $("#btn").click(function () {
+      $("#text").toggleClass("highlight");
+    });
+  </script>
+
+</body>
+</html>
